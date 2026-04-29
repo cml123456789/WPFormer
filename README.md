@@ -1,4 +1,4 @@
-The following datasets were used in our Times2D experiments, covering a wide range of real-world domains such as energy systems, weather, transportation, health, and finance.
+The following datasets were used in our WPFormer experiments, covering a wide range of real-world domains such as energy systems, weather, transportation, health, and finance.
 
 You can access all datasets here:
 
